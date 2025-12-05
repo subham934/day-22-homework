@@ -24,7 +24,6 @@ main {
 main section {
   border-radius: 10px;
   overflow: hidden;
-  flex-grow: 1;
   transition: all 0.3s ease-in;
   filter: brightness(0.6);
   cursor: pointer;
@@ -33,7 +32,6 @@ main section {
 }
 main section:hover {
   filter: brightness(1);
-  flex-grow: 1.5;
 }
 main #section1 {
   grid-area: section1;
